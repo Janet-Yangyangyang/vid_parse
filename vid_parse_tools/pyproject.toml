@@ -1,0 +1,7 @@
+[project]
+name = "vid_parse"
+version = "0.1.0"
+description = "批量解析视频内容为 CSV（语音转写 + 图像场景分析）"
+requires-python = ">=3.10"
+
+dependencies = []

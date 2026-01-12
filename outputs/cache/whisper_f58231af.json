@@ -1,0 +1,71 @@
+{
+  "text": " з tracing album album album",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.0,
+      "text": " з tracing",
+      "tokens": [
+        50364,
+        1423,
+        25262,
+        50514
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.980177402496338,
+      "compression_ratio": 0.6666666666666666,
+      "no_speech_prob": 0.5876128077507019
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 19.0,
+      "end": 23.0,
+      "text": " album",
+      "tokens": [
+        51314,
+        6030,
+        51514
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.980177402496338,
+      "compression_ratio": 0.6666666666666666,
+      "no_speech_prob": 0.5876128077507019
+    },
+    {
+      "id": 2,
+      "seek": 3000,
+      "start": 30.0,
+      "end": 34.0,
+      "text": " album",
+      "tokens": [
+        50414,
+        6030,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.761578381061554,
+      "compression_ratio": 0.38461538461538464,
+      "no_speech_prob": 0.6207100749015808
+    },
+    {
+      "id": 3,
+      "seek": 6000,
+      "start": 60.0,
+      "end": 64.0,
+      "text": " album",
+      "tokens": [
+        50414,
+        6030,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5051743388175964,
+      "compression_ratio": 0.38461538461538464,
+      "no_speech_prob": 0.7780605554580688
+    }
+  ],
+  "language": "nn"
+}

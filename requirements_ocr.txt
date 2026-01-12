@@ -1,0 +1,6 @@
+# pip install -r requirements_ocr.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+paddleocr==2.7.3
+paddlepaddle==2.5.1
+
+
